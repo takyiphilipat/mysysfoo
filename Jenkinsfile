@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     tools {
-        maven 'Maven-3.9.6'   // must match the name under Manage Jenkins → Tools
+        maven 'Maven  3.9.6' // must match the name under Manage Jenkins → Tools
     }
 
     stages {
